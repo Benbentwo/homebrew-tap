@@ -1,9 +1,9 @@
 cask "choo-choo" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.3.0"
-  sha256 arm:   "8c1db31b28e023f5592bc1783c146a61179ac8e3ca09d5d50da18539d625aabf",
-         intel: "de30420105b1a13c9f4d187a88dbf362923f1e022dea79b05fb9a84f8fd7dfd9"
+  version "0.4.0"
+  sha256 arm:   "9896c67c50ed525d3a112a967ed83a8112f151d20278605673f9fd60f47112a6",
+         intel: "9bd8740450827b342bea7d4c1424f3eb1339f20a41699a8a2ec8a07d6f6a9466"
 
   url "https://github.com/Benbentwo/choo-choo/releases/download/v#{version}/ChooChoo-#{version}-#{arch}.dmg"
   name "Choo Choo"
